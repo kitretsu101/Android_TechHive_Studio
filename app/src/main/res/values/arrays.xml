@@ -1,0 +1,15 @@
+<resources>
+    <string-array name="project_types">
+        <item>Custom Software</item>
+        <item>Web Application</item>
+        <item>Mobile App</item>
+        <item>UI/UX Design</item>
+    </string-array>
+    
+    <string-array name="budget_ranges">
+        <item>&lt; $5k</item>
+        <item>$5k - $10k</item>
+        <item>$10k - $25k</item>
+        <item>$25k+</item>
+    </string-array>
+</resources>

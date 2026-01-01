@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"
+    tools:context=".ui.home.HomeFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="80dp">
+
+        <!-- Hero Section -->
+        <TextView
+            android:id="@+id/text_hero_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="64dp"
+            android:layout_marginEnd="24dp"
+            android:text="@string/hero_title"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/text_hero_subtitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/hero_subtitle"
+            android:textSize="18sp"
+            android:textColor="@color/text_secondary"
+            android:lineSpacingExtra="4dp"
+            app:layout_constraintEnd_toEndOf="@id/text_hero_title"
+            app:layout_constraintStart_toStartOf="@id/text_hero_title"
+            app:layout_constraintTop_toBottomOf="@id/text_hero_title" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_start_project"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="@string/cta_start_project"
+            android:backgroundTint="@color/neon_blue"
+            android:textColor="@color/white"
+            android:paddingVertical="12dp"
+            android:paddingHorizontal="24dp"
+            app:cornerRadius="8dp"
+            app:layout_constraintStart_toStartOf="@id/text_hero_title"
+            app:layout_constraintTop_toBottomOf="@id/text_hero_subtitle" />
+            
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_view_work"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:layout_marginStart="16dp"
+            android:text="@string/cta_view_work"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:textColor="@color/white"
+            app:strokeColor="@color/neon_purple"
+            app:cornerRadius="8dp"
+            app:layout_constraintStart_toEndOf="@id/btn_start_project"
+            app:layout_constraintTop_toBottomOf="@id/text_hero_subtitle" />
+
+        <!-- Mock Content Below -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Trusted by Leaders"
+            android:textColor="@color/text_secondary"
+            android:layout_marginTop="64dp"
+            app:layout_constraintStart_toStartOf="@id/text_hero_title"
+            app:layout_constraintTop_toBottomOf="@id/btn_start_project" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.core.widget.NestedScrollView>

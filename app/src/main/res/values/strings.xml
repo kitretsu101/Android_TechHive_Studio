@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">TechHive Studio</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_portfolio">Portfolio</string>
+    <string name="nav_engineers">Engineers</string>
+    <string name="nav_contact">Contact</string>
+    
+    <!-- Home -->
+    <string name="hero_title">Building Scalable\nSoftware &amp; Digital\nExcellence</string>
+    <string name="hero_subtitle">We engineer robust applications, immersive web experiences, and enterprise-grade solutions.</string>
+    <string name="cta_start_project">Start Your Project</string>
+    <string name="cta_view_work">View Our Work</string>
+    
+    <!-- Contact -->
+    <string name="contact_title">Start Your Project</string>
+    <string name="label_name">Your Name</string>
+    <string name="label_email">Email Address</string>
+    <string name="label_project_type">Project Type</string>
+    <string name="label_budget">Budget Range</string>
+    <string name="label_details">Project Details</string>
+    <string name="btn_send">Send Inquiry</string>
+</resources>
