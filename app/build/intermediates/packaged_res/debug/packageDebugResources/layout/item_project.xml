@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/project_card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/spacing_md"
+    app:cardBackgroundColor="@color/cardBackground"
+    app:cardCornerRadius="@dimen/corner_radius_lg"
+    app:cardElevation="@dimen/card_elevation"
+    app:strokeColor="@color/cardBorderColor"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_md">
+
+        <!-- Project Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- Project Icon/Image placeholder -->
+            <View
+                android:id="@+id/project_image"
+                android:layout_width="@dimen/icon_size_xl"
+                android:layout_height="@dimen/icon_size_xl"
+                android:background="@drawable/bg_card_glow"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="@dimen/spacing_md"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/project_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.TechHive.Title"
+                    tools:text="Nova eCommerce"/>
+
+                <TextView
+                    android:id="@+id/project_category"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.TechHive.Caption"
+                    android:textColor="@color/colorPrimary"
+                    tools:text="E-Commerce"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/project_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:textAppearance="@style/TextAppearance.TechHive.Body"
+            android:maxLines="2"
+            android:ellipsize="end"
+            tools:text="A next-generation e-commerce platform with AI-powered recommendations"/>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="@dimen/spacing_md"
+            android:background="@color/dividerColor"/>
+
+        <!-- Problem Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/portfolio_problem"
+            android:textAppearance="@style/TextAppearance.TechHive.Caption"
+            android:textColor="@color/colorError"/>
+
+        <TextView
+            android:id="@+id/project_problem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:textAppearance="@style/TextAppearance.TechHive.Body"
+            android:maxLines="3"
+            android:ellipsize="end"
+            tools:text="The client's existing platform was slow, had poor conversion rates..."/>
+
+        <!-- Solution Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:text="@string/portfolio_solution"
+            android:textAppearance="@style/TextAppearance.TechHive.Caption"
+            android:textColor="@color/colorSuccess"/>
+
+        <TextView
+            android:id="@+id/project_solution"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:textAppearance="@style/TextAppearance.TechHive.Body"
+            android:maxLines="3"
+            android:ellipsize="end"
+            tools:text="We rebuilt the platform from the ground up with a headless commerce architecture..."/>
+
+        <!-- Outcome Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:text="@string/portfolio_outcome"
+            android:textAppearance="@style/TextAppearance.TechHive.Caption"
+            android:textColor="@color/colorPrimary"/>
+
+        <TextView
+            android:id="@+id/project_outcome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:textAppearance="@style/TextAppearance.TechHive.Body"
+            android:maxLines="2"
+            android:ellipsize="end"
+            tools:text="300% increase in mobile conversions, 2-second average page load time..."/>
+
+        <!-- Tech Stack -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:text="@string/portfolio_tech_stack"
+            android:textAppearance="@style/TextAppearance.TechHive.Caption"/>
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/tech_stack_chip_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            app:chipSpacing="@dimen/spacing_xs"/>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

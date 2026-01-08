@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="backgroundColor">#0F172A</color>
+    <color name="backgroundGradientEnd">#1E293B</color>
+    <color name="backgroundGradientStart">#0F172A</color>
+    <color name="cardBackground">#1E293B</color>
+    <color name="cardBackgroundElevated">#283548</color>
+    <color name="cardBorderColor">#334155</color>
+    <color name="cardGlowColor">#336366F1</color>
+    <color name="chipBackground">#334155</color>
+    <color name="chipBackgroundSelected">#6366F1</color>
+    <color name="chipText">#94A3B8</color>
+    <color name="chipTextSelected">#FFFFFF</color>
+    <color name="colorAccent">#8B5CF6</color>
+    <color name="colorAccentLight">#A78BFA</color>
+    <color name="colorError">#EF4444</color>
+    <color name="colorInfo">#3B82F6</color>
+    <color name="colorPrimary">#6366F1</color>
+    <color name="colorPrimaryDark">#4F46E5</color>
+    <color name="colorPrimaryLight">#818CF8</color>
+    <color name="colorSecondary">#06B6D4</color>
+    <color name="colorSecondaryDark">#0891B2</color>
+    <color name="colorSecondaryLight">#22D3EE</color>
+    <color name="colorSuccess">#10B981</color>
+    <color name="colorSurface">#1E293B</color>
+    <color name="colorSurfaceElevated">#283548</color>
+    <color name="colorSurfaceVariant">#334155</color>
+    <color name="colorWarning">#F59E0B</color>
+    <color name="dividerColor">#334155</color>
+    <color name="gradientEnd">#A855F7</color>
+    <color name="gradientMiddle">#8B5CF6</color>
+    <color name="gradientStart">#6366F1</color>
+    <color name="navBackground">#0F172A</color>
+    <color name="navItemActive">#6366F1</color>
+    <color name="navItemInactive">#64748B</color>
+    <color name="rippleColor">#336366F1</color>
+    <color name="tagBackend">#10B981</color>
+    <color name="tagDesigner">#EC4899</color>
+    <color name="tagDevOps">#F59E0B</color>
+    <color name="tagFrontend">#3B82F6</color>
+    <color name="tagFullstack">#8B5CF6</color>
+    <color name="textMuted">#64748B</color>
+    <color name="textOnPrimary">#FFFFFF</color>
+    <color name="textPrimary">#F8FAFC</color>
+    <color name="textSecondary">#94A3B8</color>
+    <dimen name="bottom_nav_height">80dp</dimen>
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="button_height_small">40dp</dimen>
+    <dimen name="button_padding_horizontal">24dp</dimen>
+    <dimen name="button_padding_vertical">12dp</dimen>
+    <dimen name="card_elevation">8dp</dimen>
+    <dimen name="card_margin">12dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="chip_height">32dp</dimen>
+    <dimen name="chip_padding_horizontal">12dp</dimen>
+    <dimen name="corner_radius_full">999dp</dimen>
+    <dimen name="corner_radius_lg">16dp</dimen>
+    <dimen name="corner_radius_md">12dp</dimen>
+    <dimen name="corner_radius_sm">8dp</dimen>
+    <dimen name="corner_radius_xl">24dp</dimen>
+    <dimen name="icon_size_2xl">64dp</dimen>
+    <dimen name="icon_size_lg">32dp</dimen>
+    <dimen name="icon_size_md">24dp</dimen>
+    <dimen name="icon_size_sm">16dp</dimen>
+    <dimen name="icon_size_xl">48dp</dimen>
+    <dimen name="nav_height">64dp</dimen>
+    <dimen name="profile_image_large">120dp</dimen>
+    <dimen name="profile_image_medium">80dp</dimen>
+    <dimen name="profile_image_small">48dp</dimen>
+    <dimen name="service_card_min_height">160dp</dimen>
+    <dimen name="service_icon_size">48dp</dimen>
+    <dimen name="spacing_2xl">48dp</dimen>
+    <dimen name="spacing_3xl">64dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="stat_value_size">32sp</dimen>
+    <dimen name="text_size_2xl">24sp</dimen>
+    <dimen name="text_size_3xl">30sp</dimen>
+    <dimen name="text_size_body">14sp</dimen>
+    <dimen name="text_size_hero">36sp</dimen>
+    <dimen name="text_size_lg">18sp</dimen>
+    <dimen name="text_size_md">16sp</dimen>
+    <dimen name="text_size_sm">12sp</dimen>
+    <dimen name="text_size_xl">20sp</dimen>
+    <dimen name="text_size_xs">10sp</dimen>
+    <string name="app_name">TechHive Studio</string>
+    <string name="back">Back</string>
+    <string name="btn_start_project">Start a Project</string>
+    <string name="btn_view_portfolio">View Portfolio</string>
+    <string name="cta_button">Get Started Today</string>
+    <string name="cta_subtitle">Let\'s turn your vision into reality with cutting-edge technology.</string>
+    <string name="cta_title">Ready to Build Something Amazing?</string>
+    <string name="engineers_subtitle">Meet the talented team behind our success</string>
+    <string name="engineers_title">Our Engineers</string>
+    <string name="filter_all">All</string>
+    <string name="filter_backend">Backend</string>
+    <string name="filter_designer">Designer</string>
+    <string name="filter_devops">DevOps</string>
+    <string name="filter_frontend">Frontend</string>
+    <string name="filter_fullstack">Fullstack</string>
+    <string name="hero_headline">Building Scalable Software.\nDesigning Digital Excellence.</string>
+    <string name="hero_subheadline">We craft exceptional digital experiences that drive business growth and user engagement.</string>
+    <string name="nav_engineers">Engineers</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_portfolio">Portfolio</string>
+    <string name="portfolio_outcome">The Outcome</string>
+    <string name="portfolio_problem">The Problem</string>
+    <string name="portfolio_solution">Our Solution</string>
+    <string name="portfolio_subtitle">Explore our latest case studies and success stories</string>
+    <string name="portfolio_tech_stack">Tech Stack</string>
+    <string name="portfolio_title">Our Portfolio</string>
+    <string name="profile_about">About</string>
+    <string name="profile_projects">Project Contributions</string>
+    <string name="profile_skills">Skills</string>
+    <string name="service_consulting_desc">Strategic guidance for digital transformation</string>
+    <string name="service_consulting_title">Tech Consulting</string>
+    <string name="service_database_desc">Scalable, optimized data solutions</string>
+    <string name="service_database_title">Database Architecture</string>
+    <string name="service_fullstack_desc">End-to-end web and mobile solutions</string>
+    <string name="service_fullstack_title">Full-Stack Development</string>
+    <string name="service_support_desc">Round-the-clock technical assistance</string>
+    <string name="service_support_title">24/7 Support</string>
+    <string name="service_uiux_desc">Beautiful, intuitive interfaces that users love</string>
+    <string name="service_uiux_title">UI/UX Design</string>
+    <string name="services_title">Our Services</string>
+    <string name="stats_clients">80+</string>
+    <string name="stats_clients_label">Happy Clients</string>
+    <string name="stats_engineers">25+</string>
+    <string name="stats_engineers_label">Expert Engineers</string>
+    <string name="stats_projects">150+</string>
+    <string name="stats_projects_label">Projects Delivered</string>
+    <string name="stats_years">8+</string>
+    <string name="stats_years_label">Years Experience</string>
+    <string name="view_details">View Details</string>
+    <style name="TextAppearance.TechHive.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/text_size_body</item>
+        <item name="android:textColor">@color/textSecondary</item>
+        <item name="android:lineSpacingMultiplier">1.5</item>
+    </style>
+    <style name="TextAppearance.TechHive.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">@dimen/text_size_sm</item>
+        <item name="android:textColor">@color/textMuted</item>
+    </style>
+    <style name="TextAppearance.TechHive.Headline" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textSize">@dimen/text_size_2xl</item>
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="TextAppearance.TechHive.Hero" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:textSize">@dimen/text_size_hero</item>
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:lineSpacingMultiplier">1.1</item>
+    </style>
+    <style name="TextAppearance.TechHive.StatValue" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:textSize">@dimen/stat_value_size</item>
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="android:fontFamily">sans-serif-bold</item>
+    </style>
+    <style name="TextAppearance.TechHive.Subtitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">@dimen/text_size_md</item>
+        <item name="android:textColor">@color/textSecondary</item>
+    </style>
+    <style name="TextAppearance.TechHive.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">@dimen/text_size_xl</item>
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Theme.TechHive" parent="Theme.Material3.Dark.NoActionBar">
+        
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorPrimaryContainer">@color/colorPrimaryLight</item>
+        <item name="colorOnPrimary">@color/textOnPrimary</item>
+        
+        
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryContainer">@color/colorSecondaryLight</item>
+        <item name="colorOnSecondary">@color/textOnPrimary</item>
+        
+        
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorSurfaceVariant">@color/colorSurfaceVariant</item>
+        <item name="colorOnSurface">@color/textPrimary</item>
+        <item name="colorOnSurfaceVariant">@color/textSecondary</item>
+        
+        
+        <item name="android:colorBackground">@color/backgroundColor</item>
+        <item name="colorOnBackground">@color/textPrimary</item>
+        
+        
+        <item name="android:statusBarColor">@color/backgroundColor</item>
+        <item name="android:navigationBarColor">@color/navBackground</item>
+        
+        
+        <item name="android:windowBackground">@color/backgroundColor</item>
+        
+        
+        <item name="materialCardViewStyle">@style/Widget.TechHive.CardView</item>
+        <item name="materialButtonStyle">@style/Widget.TechHive.Button</item>
+        <item name="chipStyle">@style/Widget.TechHive.Chip</item>
+        <item name="bottomNavigationStyle">@style/Widget.TechHive.BottomNavigation</item>
+    </style>
+    <style name="Widget.TechHive.BottomNavigation" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/navBackground</item>
+        <item name="itemIconTint">@drawable/nav_item_color</item>
+        <item name="itemTextColor">@drawable/nav_item_color</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.TechHive.BottomNavigation.ActiveIndicator</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+    <style name="Widget.TechHive.BottomNavigation.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/cardGlowColor</item>
+    </style>
+    <style name="Widget.TechHive.Button" parent="Widget.Material3.Button">
+        <item name="android:textColor">@color/textOnPrimary</item>
+        <item name="backgroundTint">@color/colorPrimary</item>
+        <item name="cornerRadius">@dimen/corner_radius_md</item>
+        <item name="android:paddingLeft">@dimen/button_padding_horizontal</item>
+        <item name="android:paddingRight">@dimen/button_padding_horizontal</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Widget.TechHive.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="strokeColor">@color/colorPrimary</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="cornerRadius">@dimen/corner_radius_md</item>
+        <item name="android:paddingLeft">@dimen/button_padding_horizontal</item>
+        <item name="android:paddingRight">@dimen/button_padding_horizontal</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="rippleColor">@color/rippleColor</item>
+    </style>
+    <style name="Widget.TechHive.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="rippleColor">@color/rippleColor</item>
+    </style>
+    <style name="Widget.TechHive.CardView" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/cardBackground</item>
+        <item name="cardCornerRadius">@dimen/corner_radius_lg</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="contentPadding">@dimen/card_padding</item>
+        <item name="strokeColor">@color/cardBorderColor</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+    <style name="Widget.TechHive.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chipBackground</item>
+        <item name="chipCornerRadius">@dimen/corner_radius_full</item>
+        <item name="android:textColor">@color/chipText</item>
+        <item name="chipMinHeight">@dimen/chip_height</item>
+        <item name="chipStartPadding">@dimen/chip_padding_horizontal</item>
+        <item name="chipEndPadding">@dimen/chip_padding_horizontal</item>
+    </style>
+    <style name="Widget.TechHive.Chip.Selected" parent="Widget.TechHive.Chip">
+        <item name="chipBackgroundColor">@color/chipBackgroundSelected</item>
+        <item name="android:textColor">@color/chipTextSelected</item>
+    </style>
+</resources>

@@ -1,20 +1,73 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Core Brand Colors -->
-    <color name="primary_dark">#050816</color> <!-- Deep background -->
-    <color name="primary_card">#0F1629</color> <!-- Card background -->
-    <color name="neon_blue">#3B82F6</color>
-    <color name="neon_purple">#A855F7</color>
+    <!-- Primary Colors - Neon Blue/Purple Accent -->
+    <color name="colorPrimary">#6366F1</color>
+    <color name="colorPrimaryDark">#4F46E5</color>
+    <color name="colorPrimaryLight">#818CF8</color>
     
-    <!-- Material 3 Standard Colors (Mapped to Brand) -->
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- Secondary Colors - Neon Cyan/Teal -->
+    <color name="colorSecondary">#06B6D4</color>
+    <color name="colorSecondaryDark">#0891B2</color>
+    <color name="colorSecondaryLight">#22D3EE</color>
+    
+    <!-- Accent Colors -->
+    <color name="colorAccent">#8B5CF6</color>
+    <color name="colorAccentLight">#A78BFA</color>
+    
+    <!-- Background Colors - Dark Theme -->
+    <color name="backgroundColor">#0F172A</color>
+    <color name="backgroundGradientStart">#0F172A</color>
+    <color name="backgroundGradientEnd">#1E293B</color>
+    
+    <!-- Surface Colors -->
+    <color name="colorSurface">#1E293B</color>
+    <color name="colorSurfaceVariant">#334155</color>
+    <color name="colorSurfaceElevated">#283548</color>
+    
+    <!-- Card Colors with Glow Effect -->
+    <color name="cardBackground">#1E293B</color>
+    <color name="cardBackgroundElevated">#283548</color>
+    <color name="cardBorderColor">#334155</color>
+    <color name="cardGlowColor">#336366F1</color>
     
     <!-- Text Colors -->
-    <color name="text_primary">#FFFFFF</color>
-    <color name="text_secondary">#94A3B8</color> <!-- gray-400 -->
+    <color name="textPrimary">#F8FAFC</color>
+    <color name="textSecondary">#94A3B8</color>
+    <color name="textMuted">#64748B</color>
+    <color name="textOnPrimary">#FFFFFF</color>
     
-    <!-- UI State Colors -->
-    <color name="divider_color">#1E293B</color>
-    <color name="input_background">#1E293B</color>
+    <!-- Status Colors -->
+    <color name="colorSuccess">#10B981</color>
+    <color name="colorWarning">#F59E0B</color>
+    <color name="colorError">#EF4444</color>
+    <color name="colorInfo">#3B82F6</color>
+    
+    <!-- Gradient Colors for Buttons -->
+    <color name="gradientStart">#6366F1</color>
+    <color name="gradientMiddle">#8B5CF6</color>
+    <color name="gradientEnd">#A855F7</color>
+    
+    <!-- Navigation -->
+    <color name="navBackground">#0F172A</color>
+    <color name="navItemActive">#6366F1</color>
+    <color name="navItemInactive">#64748B</color>
+    
+    <!-- Chip/Tag Colors -->
+    <color name="chipBackground">#334155</color>
+    <color name="chipBackgroundSelected">#6366F1</color>
+    <color name="chipText">#94A3B8</color>
+    <color name="chipTextSelected">#FFFFFF</color>
+    
+    <!-- Divider -->
+    <color name="dividerColor">#334155</color>
+    
+    <!-- Ripple -->
+    <color name="rippleColor">#336366F1</color>
+    
+    <!-- Skill Tag Colors -->
+    <color name="tagFrontend">#3B82F6</color>
+    <color name="tagBackend">#10B981</color>
+    <color name="tagFullstack">#8B5CF6</color>
+    <color name="tagDevOps">#F59E0B</color>
+    <color name="tagDesigner">#EC4899</color>
 </resources>

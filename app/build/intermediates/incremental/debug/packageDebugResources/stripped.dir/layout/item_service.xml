@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/spacing_sm"
+    app:cardBackgroundColor="@color/cardBackground"
+    app:cardCornerRadius="@dimen/corner_radius_lg"
+    app:cardElevation="@dimen/card_elevation"
+    app:strokeColor="@color/cardBorderColor"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="@dimen/spacing_md"
+        android:minHeight="@dimen/service_card_min_height">
+
+        <ImageView
+            android:id="@+id/service_icon"
+            android:layout_width="@dimen/service_icon_size"
+            android:layout_height="@dimen/service_icon_size"
+            android:tint="@color/colorPrimary"
+            android:contentDescription="@null"/>
+
+        <TextView
+            android:id="@+id/service_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:textAppearance="@style/TextAppearance.TechHive.Title"
+            android:textSize="@dimen/text_size_md"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/service_description"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:textAppearance="@style/TextAppearance.TechHive.Caption"
+            android:gravity="center"
+            android:maxLines="2"/>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

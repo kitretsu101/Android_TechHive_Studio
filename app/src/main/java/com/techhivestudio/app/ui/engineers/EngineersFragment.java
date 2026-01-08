@@ -5,45 +5,106 @@ import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
-import androidx.lifecycle.ViewModelProvider;
 import androidx.recyclerview.widget.GridLayoutManager;
-import com.techhivestudio.app.databinding.FragmentEngineersBinding;
-import com.techhivestudio.app.ui.EngineerDetailActivity;
-import com.techhivestudio.app.utils.GridSpacingItemDecoration;
+import androidx.recyclerview.widget.RecyclerView;
 
-public class EngineersFragment extends Fragment {
+import com.google.android.material.chip.Chip;
+import com.google.android.material.chip.ChipGroup;
+import com.techhivestudio.app.R;
+import com.techhivestudio.app.adapter.EngineerAdapter;
+import com.techhivestudio.app.data.DataRepository;
+import com.techhivestudio.app.model.Engineer;
 
-    private FragmentEngineersBinding binding;
+import java.util.List;
 
-    public View onCreateView(@NonNull LayoutInflater inflater,
-            ViewGroup container, Bundle savedInstanceState) {
-        EngineersViewModel engineersViewModel = new ViewModelProvider(this).get(EngineersViewModel.class);
+/**
+ * Engineers list fragment with category filtering.
+ */
+public class EngineersFragment extends Fragment implements EngineerAdapter.OnEngineerClickListener {
 
-        binding = FragmentEngineersBinding.inflate(inflater, container, false);
-        View root = binding.getRoot();
+    private RecyclerView engineersRecycler;
+    private EngineerAdapter engineerAdapter;
+    private ChipGroup filterChipGroup;
+    private String currentFilter = "All";
 
-        binding.recyclerEngineers.setLayoutManager(new GridLayoutManager(getContext(), 2));
-        binding.recyclerEngineers.addItemDecoration(new GridSpacingItemDecoration(2, 32, true));
-
-        engineersViewModel.engineers.observe(getViewLifecycleOwner(), engineers -> {
-            EngineersAdapter adapter = new EngineersAdapter(engineers, engineer -> {
-                Intent intent = new Intent(getActivity(), EngineerDetailActivity.class);
-                intent.putExtra(EngineerDetailActivity.EXTRA_ENGINEER_NAME, engineer.getName());
-                intent.putExtra(EngineerDetailActivity.EXTRA_ENGINEER_ROLE, engineer.getRole());
-                intent.putExtra(EngineerDetailActivity.EXTRA_ENGINEER_BIO, engineer.getBio());
-                startActivity(intent);
-            });
-            binding.recyclerEngineers.setAdapter(adapter);
-        });
-
-        return root;
+    @Nullable
+    @Override
+    public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container,
+            @Nullable Bundle savedInstanceState) {
+        return inflater.inflate(R.layout.fragment_engineers, container, false);
     }
 
     @Override
-    public void onDestroyView() {
-        super.onDestroyView();
-        binding = null;
+    public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
+        super.onViewCreated(view, savedInstanceState);
+
+        setupViews(view);
+        setupFilters();
+        loadData();
+    }
+
+    private void setupViews(View view) {
+        engineersRecycler = view.findViewById(R.id.engineers_recycler);
+        engineersRecycler.setLayoutManager(new GridLayoutManager(getContext(), 2));
+
+        filterChipGroup = view.findViewById(R.id.filter_chip_group);
+    }
+
+    private void setupFilters() {
+        filterChipGroup.setOnCheckedStateChangeListener((group, checkedIds) -> {
+            if (checkedIds.isEmpty())
+                return;
+
+            int checkedId = checkedIds.get(0);
+            Chip chip = filterChipGroup.findViewById(checkedId);
+            if (chip != null) {
+                String filterText = chip.getText().toString();
+                currentFilter = filterText;
+                filterEngineers(filterText);
+
+                // Update chip styles
+                updateChipStyles(checkedId);
+            }
+        });
+    }
+
+    private void updateChipStyles(int selectedId) {
+        for (int i = 0; i < filterChipGroup.getChildCount(); i++) {
+            Chip chip = (Chip) filterChipGroup.getChildAt(i);
+            if (chip.getId() == selectedId) {
+                chip.setChipBackgroundColorResource(R.color.chipBackgroundSelected);
+                chip.setTextColor(getResources().getColor(R.color.chipTextSelected, null));
+            } else {
+                chip.setChipBackgroundColorResource(R.color.chipBackground);
+                chip.setTextColor(getResources().getColor(R.color.chipText, null));
+            }
+        }
+    }
+
+    private void loadData() {
+        List<Engineer> engineers = DataRepository.getInstance().getAllEngineers();
+        engineerAdapter = new EngineerAdapter(engineers, this);
+        engineersRecycler.setAdapter(engineerAdapter);
+    }
+
+    private void filterEngineers(String category) {
+        List<Engineer> filtered;
+        if (category.equals("All")) {
+            filtered = DataRepository.getInstance().getAllEngineers();
+        } else {
+            filtered = DataRepository.getInstance().getEngineersByCategory(category);
+        }
+        engineerAdapter.updateEngineers(filtered);
+    }
+
+    @Override
+    public void onEngineerClick(Engineer engineer) {
+        Intent intent = new Intent(getContext(), EngineerProfileActivity.class);
+        intent.putExtra(EngineerProfileActivity.EXTRA_ENGINEER_ID, engineer.getId());
+        startActivity(intent);
     }
 }

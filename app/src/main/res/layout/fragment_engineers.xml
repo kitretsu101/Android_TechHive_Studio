@@ -1,33 +1,107 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".ui.engineers.EngineersFragment">
+    android:orientation="vertical"
+    android:background="@android:color/transparent">
 
-    <TextView
-        android:id="@+id/text_engineers_header"
-        android:layout_width="0dp"
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_margin="16dp"
-        android:text="Meet Our Team"
-        android:textColor="@color/white"
-        android:textSize="28sp"
-        android:textStyle="bold"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="@dimen/spacing_md">
 
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/engineers_title"
+            android:textAppearance="@style/TextAppearance.TechHive.Headline"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:text="@string/engineers_subtitle"
+            android:textAppearance="@style/TextAppearance.TechHive.Caption"/>
+    </LinearLayout>
+
+    <!-- Filter Chips -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:paddingHorizontal="@dimen/spacing_md"
+        android:clipToPadding="false">
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/filter_chip_group"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:singleSelection="true"
+            app:selectionRequired="true">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_all"
+                style="@style/Widget.TechHive.Chip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/filter_all"
+                android:checked="true"
+                app:chipBackgroundColor="@color/chipBackgroundSelected"
+                android:textColor="@color/chipTextSelected"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_frontend"
+                style="@style/Widget.TechHive.Chip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/filter_frontend"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_backend"
+                style="@style/Widget.TechHive.Chip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/filter_backend"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_fullstack"
+                style="@style/Widget.TechHive.Chip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/filter_fullstack"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_devops"
+                style="@style/Widget.TechHive.Chip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/filter_devops"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_designer"
+                style="@style/Widget.TechHive.Chip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/filter_designer"/>
+
+        </com.google.android.material.chip.ChipGroup>
+    </HorizontalScrollView>
+
+    <!-- Engineers Grid -->
     <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/recycler_engineers"
-        android:layout_width="0dp"
+        android:id="@+id/engineers_recycler"
+        android:layout_width="match_parent"
         android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:paddingHorizontal="@dimen/spacing_sm"
         android:clipToPadding="false"
-        android:padding="8dp"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/text_engineers_header" />
+        tools:listitem="@layout/item_engineer"/>
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

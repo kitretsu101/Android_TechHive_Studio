@@ -1,84 +1,205 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@android:color/transparent"
-    tools:context=".ui.home.HomeFragment">
+    android:fillViewport="true"
+    android:background="@android:color/transparent">
 
-    <androidx.constraintlayout.widget.ConstraintLayout
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:paddingBottom="80dp">
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_md">
 
         <!-- Hero Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="@dimen/spacing_2xl"
+            android:paddingBottom="@dimen/spacing_xl">
+
+            <TextView
+                android:id="@+id/hero_headline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/hero_headline"
+                android:textAppearance="@style/TextAppearance.TechHive.Hero"
+                android:gravity="center"
+                android:lineSpacingMultiplier="1.2"/>
+
+            <TextView
+                android:id="@+id/hero_subheadline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:text="@string/hero_subheadline"
+                android:textAppearance="@style/TextAppearance.TechHive.Body"
+                android:gravity="center"
+                android:paddingHorizontal="@dimen/spacing_lg"/>
+
+            <!-- CTA Buttons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="@dimen/spacing_xl">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_start_project"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_start_project"
+                    android:background="@drawable/bg_button_gradient"
+                    android:textColor="@color/textOnPrimary"
+                    app:backgroundTint="@null"
+                    app:cornerRadius="@dimen/corner_radius_md"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_view_portfolio"
+                    style="@style/Widget.TechHive.Button.Outlined"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/spacing_md"
+                    android:text="@string/btn_view_portfolio"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Services Section -->
         <TextView
-            android:id="@+id/text_hero_title"
-            android:layout_width="0dp"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginStart="24dp"
-            android:layout_marginTop="64dp"
-            android:layout_marginEnd="24dp"
-            android:text="@string/hero_title"
-            android:textSize="36sp"
-            android:textStyle="bold"
-            android:textColor="@color/white"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toTopOf="parent" />
+            android:layout_marginTop="@dimen/spacing_xl"
+            android:layout_marginBottom="@dimen/spacing_md"
+            android:text="@string/services_title"
+            android:textAppearance="@style/TextAppearance.TechHive.Headline"
+            android:gravity="center"/>
 
-        <TextView
-            android:id="@+id/text_hero_subtitle"
-            android:layout_width="0dp"
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/services_recycler"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:text="@string/hero_subtitle"
-            android:textSize="18sp"
-            android:textColor="@color/text_secondary"
-            android:lineSpacingExtra="4dp"
-            app:layout_constraintEnd_toEndOf="@id/text_hero_title"
-            app:layout_constraintStart_toStartOf="@id/text_hero_title"
-            app:layout_constraintTop_toBottomOf="@id/text_hero_title" />
+            android:clipToPadding="false"
+            android:overScrollMode="never"
+            tools:listitem="@layout/item_service"/>
 
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btn_start_project"
-            android:layout_width="wrap_content"
+        <!-- Stats Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="32dp"
-            android:text="@string/cta_start_project"
-            android:backgroundTint="@color/neon_blue"
-            android:textColor="@color/white"
-            android:paddingVertical="12dp"
-            android:paddingHorizontal="24dp"
-            app:cornerRadius="8dp"
-            app:layout_constraintStart_toStartOf="@id/text_hero_title"
-            app:layout_constraintTop_toBottomOf="@id/text_hero_subtitle" />
-            
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btn_view_work"
-            android:layout_width="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/spacing_xl"
+            android:gravity="center"
+            android:background="@drawable/bg_card"
+            android:padding="@dimen/spacing_lg">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/stats_projects"
+                    android:textAppearance="@style/TextAppearance.TechHive.StatValue"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/stats_projects_label"
+                    android:textAppearance="@style/TextAppearance.TechHive.Caption"
+                    android:textAlignment="center"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/stats_clients"
+                    android:textAppearance="@style/TextAppearance.TechHive.StatValue"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/stats_clients_label"
+                    android:textAppearance="@style/TextAppearance.TechHive.Caption"
+                    android:textAlignment="center"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/stats_engineers"
+                    android:textAppearance="@style/TextAppearance.TechHive.StatValue"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/stats_engineers_label"
+                    android:textAppearance="@style/TextAppearance.TechHive.Caption"
+                    android:textAlignment="center"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- CTA Banner -->
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="32dp"
-            android:layout_marginStart="16dp"
-            android:text="@string/cta_view_work"
-            style="@style/Widget.Material3.Button.OutlinedButton"
-            android:textColor="@color/white"
-            app:strokeColor="@color/neon_purple"
-            app:cornerRadius="8dp"
-            app:layout_constraintStart_toEndOf="@id/btn_start_project"
-            app:layout_constraintTop_toBottomOf="@id/text_hero_subtitle" />
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/spacing_xl"
+            android:layout_marginBottom="@dimen/spacing_lg"
+            android:background="@drawable/bg_cta_banner">
 
-        <!-- Mock Content Below -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Trusted by Leaders"
-            android:textColor="@color/text_secondary"
-            android:layout_marginTop="64dp"
-            app:layout_constraintStart_toStartOf="@id/text_hero_title"
-            app:layout_constraintTop_toBottomOf="@id/btn_start_project" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/cta_title"
+                android:textAppearance="@style/TextAppearance.TechHive.Title"
+                android:textColor="@color/textOnPrimary"
+                android:gravity="center"/>
 
-    </androidx.constraintlayout.widget.ConstraintLayout>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:text="@string/cta_subtitle"
+                android:textAppearance="@style/TextAppearance.TechHive.Body"
+                android:textColor="@color/textOnPrimary"
+                android:alpha="0.9"
+                android:gravity="center"/>
 
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_cta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:text="@string/cta_button"
+                android:textColor="@color/colorPrimary"
+                app:backgroundTint="@color/textOnPrimary"
+                app:cornerRadius="@dimen/corner_radius_md"/>
+        </LinearLayout>
+
+    </LinearLayout>
 </androidx.core.widget.NestedScrollView>

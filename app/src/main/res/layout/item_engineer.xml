@@ -1,56 +1,99 @@
 <?xml version="1.0" encoding="utf-8"?>
-<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/engineer_card"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_margin="8dp"
-    app:cardBackgroundColor="@color/primary_card"
-    app:cardCornerRadius="16dp"
-    app:cardElevation="2dp"
-    app:strokeColor="#1E293B"
-    app:strokeWidth="1dp">
+    android:layout_margin="@dimen/spacing_sm"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardBackgroundColor="@color/cardBackground"
+    app:cardCornerRadius="@dimen/corner_radius_lg"
+    app:cardElevation="@dimen/card_elevation"
+    app:strokeColor="@color/cardBorderColor"
+    app:strokeWidth="1dp"
+    app:rippleColor="@color/rippleColor">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:gravity="center"
-        android:padding="16dp">
+        android:padding="@dimen/spacing_md">
 
-        <com.google.android.material.imageview.ShapeableImageView
-            android:id="@+id/image_engineer_avatar"
-            android:layout_width="80dp"
-            android:layout_height="80dp"
-            android:background="#1E293B"
-            app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Full" />
-
-        <TextView
-            android:id="@+id/text_engineer_name"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:text="Alex Rivera"
-            android:textColor="@color/white"
-            android:textStyle="bold"
-            android:textSize="16sp" />
-
-        <TextView
-            android:id="@+id/text_engineer_role"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
-            android:text="Full Stack Engineer"
-            android:textColor="@color/text_secondary"
-            android:textSize="12sp" />
-            
-        <com.google.android.material.button.MaterialButton
+        <!-- Profile Image -->
+        <FrameLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:text="View Profile"
-            style="@style/Widget.Material3.Button.TonalButton"
-            android:textSize="12sp" />
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/engineer_image"
+                android:layout_width="@dimen/profile_image_medium"
+                android:layout_height="@dimen/profile_image_medium"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_circle"
+                android:scaleType="centerCrop"
+                android:contentDescription="@null"
+                tools:src="@drawable/bg_circle"/>
+
+            <!-- Category Badge -->
+            <TextView
+                android:id="@+id/engineer_category_badge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top|end"
+                android:background="@drawable/bg_chip"
+                android:paddingHorizontal="@dimen/spacing_sm"
+                android:paddingVertical="@dimen/spacing_xs"
+                android:textAppearance="@style/TextAppearance.TechHive.Caption"
+                android:textSize="@dimen/text_size_xs"
+                tools:text="Frontend"/>
+        </FrameLayout>
+
+        <!-- Name -->
+        <TextView
+            android:id="@+id/engineer_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.TechHive.Title"
+            android:textSize="@dimen/text_size_md"
+            tools:text="Alex Chen"/>
+
+        <!-- Role -->
+        <TextView
+            android:id="@+id/engineer_role"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.TechHive.Caption"
+            android:textColor="@color/colorPrimary"
+            tools:text="Senior Frontend Developer"/>
+
+        <!-- Short Bio -->
+        <TextView
+            android:id="@+id/engineer_bio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.TechHive.Caption"
+            android:maxLines="2"
+            android:ellipsize="end"
+            tools:text="React specialist with 8+ years building modern web apps"/>
+
+        <!-- Skills Tags -->
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/skills_chip_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:gravity="center"
+            app:chipSpacing="@dimen/spacing_xs"
+            app:singleLine="true"/>
 
     </LinearLayout>
-
 </com.google.android.material.card.MaterialCardView>

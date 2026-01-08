@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.techhivestudio.app-mergeDebugResources-32:/layout/fragment_home.xml",
+        "source": "com.techhivestudio.app-main-35:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.techhivestudio.app-mergeDebugResources-32:/layout/fragment_engineers.xml",
+        "source": "com.techhivestudio.app-main-35:/layout/fragment_engineers.xml"
+    },
+    {
+        "merged": "com.techhivestudio.app-mergeDebugResources-32:/layout/item_project.xml",
+        "source": "com.techhivestudio.app-main-35:/layout/item_project.xml"
+    },
+    {
+        "merged": "com.techhivestudio.app-mergeDebugResources-32:/layout/activity_engineer_profile.xml",
+        "source": "com.techhivestudio.app-main-35:/layout/activity_engineer_profile.xml"
+    },
+    {
+        "merged": "com.techhivestudio.app-mergeDebugResources-32:/layout/item_service.xml",
+        "source": "com.techhivestudio.app-main-35:/layout/item_service.xml"
+    },
+    {
+        "merged": "com.techhivestudio.app-mergeDebugResources-32:/layout/activity_main.xml",
+        "source": "com.techhivestudio.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.techhivestudio.app-mergeDebugResources-32:/layout/fragment_portfolio.xml",
+        "source": "com.techhivestudio.app-main-35:/layout/fragment_portfolio.xml"
+    },
+    {
+        "merged": "com.techhivestudio.app-mergeDebugResources-32:/layout/item_engineer.xml",
+        "source": "com.techhivestudio.app-main-35:/layout/item_engineer.xml"
+    }
+]

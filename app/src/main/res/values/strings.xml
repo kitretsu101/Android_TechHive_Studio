@@ -3,23 +3,67 @@
     
     <!-- Navigation -->
     <string name="nav_home">Home</string>
-    <string name="nav_services">Services</string>
-    <string name="nav_portfolio">Portfolio</string>
     <string name="nav_engineers">Engineers</string>
-    <string name="nav_contact">Contact</string>
+    <string name="nav_portfolio">Portfolio</string>
     
-    <!-- Home -->
-    <string name="hero_title">Building Scalable\nSoftware &amp; Digital\nExcellence</string>
-    <string name="hero_subtitle">We engineer robust applications, immersive web experiences, and enterprise-grade solutions.</string>
-    <string name="cta_start_project">Start Your Project</string>
-    <string name="cta_view_work">View Our Work</string>
+    <!-- Home Screen -->
+    <string name="hero_headline">Building Scalable Software.\nDesigning Digital Excellence.</string>
+    <string name="hero_subheadline">We craft exceptional digital experiences that drive business growth and user engagement.</string>
+    <string name="btn_start_project">Start a Project</string>
+    <string name="btn_view_portfolio">View Portfolio</string>
     
-    <!-- Contact -->
-    <string name="contact_title">Start Your Project</string>
-    <string name="label_name">Your Name</string>
-    <string name="label_email">Email Address</string>
-    <string name="label_project_type">Project Type</string>
-    <string name="label_budget">Budget Range</string>
-    <string name="label_details">Project Details</string>
-    <string name="btn_send">Send Inquiry</string>
+    <!-- Services -->
+    <string name="services_title">Our Services</string>
+    <string name="service_uiux_title">UI/UX Design</string>
+    <string name="service_uiux_desc">Beautiful, intuitive interfaces that users love</string>
+    <string name="service_fullstack_title">Full-Stack Development</string>
+    <string name="service_fullstack_desc">End-to-end web and mobile solutions</string>
+    <string name="service_database_title">Database Architecture</string>
+    <string name="service_database_desc">Scalable, optimized data solutions</string>
+    <string name="service_consulting_title">Tech Consulting</string>
+    <string name="service_consulting_desc">Strategic guidance for digital transformation</string>
+    <string name="service_support_title">24/7 Support</string>
+    <string name="service_support_desc">Round-the-clock technical assistance</string>
+    
+    <!-- Stats -->
+    <string name="stats_projects">150+</string>
+    <string name="stats_projects_label">Projects Delivered</string>
+    <string name="stats_clients">80+</string>
+    <string name="stats_clients_label">Happy Clients</string>
+    <string name="stats_engineers">25+</string>
+    <string name="stats_engineers_label">Expert Engineers</string>
+    <string name="stats_years">8+</string>
+    <string name="stats_years_label">Years Experience</string>
+    
+    <!-- CTA Banner -->
+    <string name="cta_title">Ready to Build Something Amazing?</string>
+    <string name="cta_subtitle">Let\'s turn your vision into reality with cutting-edge technology.</string>
+    <string name="cta_button">Get Started Today</string>
+    
+    <!-- Engineers Screen -->
+    <string name="engineers_title">Our Engineers</string>
+    <string name="engineers_subtitle">Meet the talented team behind our success</string>
+    <string name="filter_all">All</string>
+    <string name="filter_frontend">Frontend</string>
+    <string name="filter_backend">Backend</string>
+    <string name="filter_fullstack">Fullstack</string>
+    <string name="filter_devops">DevOps</string>
+    <string name="filter_designer">Designer</string>
+    
+    <!-- Engineer Profile -->
+    <string name="profile_about">About</string>
+    <string name="profile_skills">Skills</string>
+    <string name="profile_projects">Project Contributions</string>
+    
+    <!-- Portfolio Screen -->
+    <string name="portfolio_title">Our Portfolio</string>
+    <string name="portfolio_subtitle">Explore our latest case studies and success stories</string>
+    <string name="portfolio_problem">The Problem</string>
+    <string name="portfolio_solution">Our Solution</string>
+    <string name="portfolio_outcome">The Outcome</string>
+    <string name="portfolio_tech_stack">Tech Stack</string>
+    
+    <!-- General -->
+    <string name="view_details">View Details</string>
+    <string name="back">Back</string>
 </resources>

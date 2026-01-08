@@ -1,25 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.TechHiveStudio" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- We are forcing Dark Theme aesthetics as per requirements -->
-        <item name="colorPrimary">@color/neon_blue</item>
-        <item name="colorPrimaryVariant">@color/primary_dark</item>
-        <item name="colorOnPrimary">@color/white</item>
+    <!-- Base Application Theme -->
+    <style name="Theme.TechHive" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorPrimaryContainer">@color/colorPrimaryLight</item>
+        <item name="colorOnPrimary">@color/textOnPrimary</item>
         
-        <!-- Backgrounds -->
-        <item name="android:windowBackground">@color/primary_dark</item>
-        <item name="colorSurface">@color/primary_card</item>
-        <item name="colorOnSurface">@color/text_primary</item>
-
+        <!-- Secondary Colors -->
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryContainer">@color/colorSecondaryLight</item>
+        <item name="colorOnSecondary">@color/textOnPrimary</item>
+        
+        <!-- Surface Colors -->
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorSurfaceVariant">@color/colorSurfaceVariant</item>
+        <item name="colorOnSurface">@color/textPrimary</item>
+        <item name="colorOnSurfaceVariant">@color/textSecondary</item>
+        
+        <!-- Background -->
+        <item name="android:colorBackground">@color/backgroundColor</item>
+        <item name="colorOnBackground">@color/textPrimary</item>
+        
         <!-- Status Bar -->
-        <item name="android:statusBarColor">@color/primary_dark</item>
-        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/backgroundColor</item>
+        <item name="android:navigationBarColor">@color/navBackground</item>
         
-        <!-- Typography -->
-        <item name="android:textColorPrimary">@color/text_primary</item>
-        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <!-- Window -->
+        <item name="android:windowBackground">@color/backgroundColor</item>
+        
+        <!-- Material Components -->
+        <item name="materialCardViewStyle">@style/Widget.TechHive.CardView</item>
+        <item name="materialButtonStyle">@style/Widget.TechHive.Button</item>
+        <item name="chipStyle">@style/Widget.TechHive.Chip</item>
+        <item name="bottomNavigationStyle">@style/Widget.TechHive.BottomNavigation</item>
     </style>
 
-    <style name="Theme.TechHiveStudio" parent="Base.Theme.TechHiveStudio" />
+    <!-- Card Style -->
+    <style name="Widget.TechHive.CardView" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/cardBackground</item>
+        <item name="cardCornerRadius">@dimen/corner_radius_lg</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="contentPadding">@dimen/card_padding</item>
+        <item name="strokeColor">@color/cardBorderColor</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <!-- Primary Button Style -->
+    <style name="Widget.TechHive.Button" parent="Widget.Material3.Button">
+        <item name="android:textColor">@color/textOnPrimary</item>
+        <item name="backgroundTint">@color/colorPrimary</item>
+        <item name="cornerRadius">@dimen/corner_radius_md</item>
+        <item name="android:paddingLeft">@dimen/button_padding_horizontal</item>
+        <item name="android:paddingRight">@dimen/button_padding_horizontal</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Outlined Button Style -->
+    <style name="Widget.TechHive.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="strokeColor">@color/colorPrimary</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="cornerRadius">@dimen/corner_radius_md</item>
+        <item name="android:paddingLeft">@dimen/button_padding_horizontal</item>
+        <item name="android:paddingRight">@dimen/button_padding_horizontal</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="rippleColor">@color/rippleColor</item>
+    </style>
+
+    <!-- Text Button Style -->
+    <style name="Widget.TechHive.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="rippleColor">@color/rippleColor</item>
+    </style>
+
+    <!-- Chip Style -->
+    <style name="Widget.TechHive.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chipBackground</item>
+        <item name="chipCornerRadius">@dimen/corner_radius_full</item>
+        <item name="android:textColor">@color/chipText</item>
+        <item name="chipMinHeight">@dimen/chip_height</item>
+        <item name="chipStartPadding">@dimen/chip_padding_horizontal</item>
+        <item name="chipEndPadding">@dimen/chip_padding_horizontal</item>
+    </style>
+    
+    <!-- Chip Selected -->
+    <style name="Widget.TechHive.Chip.Selected" parent="Widget.TechHive.Chip">
+        <item name="chipBackgroundColor">@color/chipBackgroundSelected</item>
+        <item name="android:textColor">@color/chipTextSelected</item>
+    </style>
+
+    <!-- Bottom Navigation Style -->
+    <style name="Widget.TechHive.BottomNavigation" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/navBackground</item>
+        <item name="itemIconTint">@drawable/nav_item_color</item>
+        <item name="itemTextColor">@drawable/nav_item_color</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.TechHive.BottomNavigation.ActiveIndicator</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+    
+    <style name="Widget.TechHive.BottomNavigation.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/cardGlowColor</item>
+    </style>
+
+    <!-- Text Styles -->
+    <style name="TextAppearance.TechHive.Hero" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:textSize">@dimen/text_size_hero</item>
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:lineSpacingMultiplier">1.1</item>
+    </style>
+
+    <style name="TextAppearance.TechHive.Headline" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textSize">@dimen/text_size_2xl</item>
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextAppearance.TechHive.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">@dimen/text_size_xl</item>
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextAppearance.TechHive.Subtitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">@dimen/text_size_md</item>
+        <item name="android:textColor">@color/textSecondary</item>
+    </style>
+
+    <style name="TextAppearance.TechHive.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/text_size_body</item>
+        <item name="android:textColor">@color/textSecondary</item>
+        <item name="android:lineSpacingMultiplier">1.5</item>
+    </style>
+
+    <style name="TextAppearance.TechHive.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">@dimen/text_size_sm</item>
+        <item name="android:textColor">@color/textMuted</item>
+    </style>
+    
+    <style name="TextAppearance.TechHive.StatValue" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:textSize">@dimen/stat_value_size</item>
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="android:fontFamily">sans-serif-bold</item>
+    </style>
 </resources>
