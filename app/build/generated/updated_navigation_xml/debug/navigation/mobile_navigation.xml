@@ -1,0 +1,32 @@
+<navigation
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:id="@+id/mobile_navigation"
+app:startDestination="@+id/navigation_home" >
+<fragment
+    android:id="@+id/navigation_home"
+    android:name="com.techhivestudio.app.ui.home.HomeFragment"
+    android:label="@string/nav_home"
+    tools:layout="@layout/fragment_home" />
+<fragment
+    android:id="@+id/navigation_services"
+    android:name="com.techhivestudio.app.ui.services.ServicesFragment"
+    android:label="@string/nav_services"
+    tools:layout="@layout/fragment_services" />
+<fragment
+    android:id="@+id/navigation_portfolio"
+    android:name="com.techhivestudio.app.ui.portfolio.PortfolioFragment"
+    android:label="@string/nav_portfolio"
+    tools:layout="@layout/fragment_portfolio" />
+<fragment
+    android:id="@+id/navigation_engineers"
+    android:name="com.techhivestudio.app.ui.engineers.EngineersFragment"
+    android:label="@string/nav_engineers"
+    tools:layout="@layout/fragment_engineers" />
+<fragment
+    android:id="@+id/navigation_contact"
+    android:name="com.techhivestudio.app.ui.contact.ContactFragment"
+    android:label="@string/nav_contact"
+    tools:layout="@layout/fragment_contact" />
+</navigation>

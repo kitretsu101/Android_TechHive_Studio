@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="budget_ranges">
+        <item>&lt; $5k</item>
+        <item>$5k - $10k</item>
+        <item>$10k - $25k</item>
+        <item>$25k+</item>
+    </string-array>
+    <string-array name="project_types">
+        <item>Custom Software</item>
+        <item>Web Application</item>
+        <item>Mobile App</item>
+        <item>UI/UX Design</item>
+    </string-array>
     <color name="backgroundColor">#0F172A</color>
     <color name="backgroundGradientEnd">#1E293B</color>
     <color name="backgroundGradientStart">#0F172A</color>
@@ -33,6 +45,9 @@
     <color name="navBackground">#0F172A</color>
     <color name="navItemActive">#6366F1</color>
     <color name="navItemInactive">#64748B</color>
+    <color name="neon_blue">#06B6D4</color>
+    <color name="primary_card">#1E293B</color>
+    <color name="primary_dark">#4F46E5</color>
     <color name="rippleColor">#336366F1</color>
     <color name="tagBackend">#10B981</color>
     <color name="tagDesigner">#EC4899</color>
@@ -43,6 +58,8 @@
     <color name="textOnPrimary">#FFFFFF</color>
     <color name="textPrimary">#F8FAFC</color>
     <color name="textSecondary">#94A3B8</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="white">#FFFFFF</color>
     <dimen name="bottom_nav_height">80dp</dimen>
     <dimen name="button_height">56dp</dimen>
     <dimen name="button_height_small">40dp</dimen>
@@ -88,8 +105,10 @@
     <dimen name="text_size_xs">10sp</dimen>
     <string name="app_name">TechHive Studio</string>
     <string name="back">Back</string>
+    <string name="btn_send">Send Message</string>
     <string name="btn_start_project">Start a Project</string>
     <string name="btn_view_portfolio">View Portfolio</string>
+    <string name="contact_title">Contact Us</string>
     <string name="cta_button">Get Started Today</string>
     <string name="cta_subtitle">Let\'s turn your vision into reality with cutting-edge technology.</string>
     <string name="cta_title">Ready to Build Something Amazing?</string>
@@ -103,9 +122,16 @@
     <string name="filter_fullstack">Fullstack</string>
     <string name="hero_headline">Building Scalable Software.\nDesigning Digital Excellence.</string>
     <string name="hero_subheadline">We craft exceptional digital experiences that drive business growth and user engagement.</string>
+    <string name="label_budget">Budget</string>
+    <string name="label_details">Project Details</string>
+    <string name="label_email">Email</string>
+    <string name="label_name">Name</string>
+    <string name="label_project_type">Project Type</string>
+    <string name="nav_contact">Contact</string>
     <string name="nav_engineers">Engineers</string>
     <string name="nav_home">Home</string>
     <string name="nav_portfolio">Portfolio</string>
+    <string name="nav_services">Services</string>
     <string name="portfolio_outcome">The Outcome</string>
     <string name="portfolio_problem">The Problem</string>
     <string name="portfolio_solution">Our Solution</string>

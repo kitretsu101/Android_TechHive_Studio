@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.techhivestudio.app-mergeDebugResources-31:/values-v16/values-v16.xml",
+            "outputFile": "com.techhivestudio.app-mergeDebugResources-43:/values-v16/values-v16.xml",
             "map": [
                 {
                     "source": "C:\\Users\\DFIT\\.gradle\\caches\\8.13\\transforms\\bfa76068636005cc017f8d222fde73a4\\transformed\\core-1.12.0\\res\\values-v16\\values-v16.xml",

@@ -70,4 +70,11 @@
     <color name="tagFullstack">#8B5CF6</color>
     <color name="tagDevOps">#F59E0B</color>
     <color name="tagDesigner">#EC4899</color>
+    
+    <!-- Additional Colors for Layout Compatibility -->
+    <color name="primary_dark">#4F46E5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="neon_blue">#06B6D4</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="primary_card">#1E293B</color>
 </resources>

@@ -1,0 +1,1 @@
+D:\Android_TechHive\app\build\intermediates\compiled_navigation_res\debug\compileDebugNavigationResources\navigation_mobile_navigation.xml.flat 

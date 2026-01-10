@@ -49,8 +49,8 @@ public class EngineersAdapter extends RecyclerView.Adapter<EngineersAdapter.Engi
         }
 
         public void bind(EngineerProfile engineer, OnEngineerClickListener listener) {
-            binding.textEngineerName.setText(engineer.getName());
-            binding.textEngineerRole.setText(engineer.getRole());
+            binding.engineerName.setText(engineer.getName());
+            binding.engineerRole.setText(engineer.getRole());
             binding.getRoot().setOnClickListener(v -> listener.onEngineerClick(engineer));
         }
     }

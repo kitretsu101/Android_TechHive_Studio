@@ -44,9 +44,9 @@ public class ServicesAdapter extends RecyclerView.Adapter<ServicesAdapter.Servic
         }
 
         public void bind(ServiceItem item) {
-            binding.textServiceTitle.setText(item.getTitle());
-            binding.textServiceDesc.setText(item.getDescription());
-            binding.iconService.setImageResource(item.getIconResId());
+            binding.serviceTitle.setText(item.getTitle());
+            binding.serviceDescription.setText(item.getDescription());
+            binding.serviceIcon.setImageResource(item.getIconResId());
         }
     }
 }

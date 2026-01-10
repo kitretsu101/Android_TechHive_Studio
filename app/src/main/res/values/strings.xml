@@ -66,4 +66,17 @@
     <!-- General -->
     <string name="view_details">View Details</string>
     <string name="back">Back</string>
+    
+    <!-- Navigation Additional -->
+    <string name="nav_services">Services</string>
+    <string name="nav_contact">Contact</string>
+    
+    <!-- Contact Form -->
+    <string name="contact_title">Contact Us</string>
+    <string name="label_name">Name</string>
+    <string name="label_email">Email</string>
+    <string name="label_project_type">Project Type</string>
+    <string name="label_budget">Budget</string>
+    <string name="label_details">Project Details</string>
+    <string name="btn_send">Send Message</string>
 </resources>

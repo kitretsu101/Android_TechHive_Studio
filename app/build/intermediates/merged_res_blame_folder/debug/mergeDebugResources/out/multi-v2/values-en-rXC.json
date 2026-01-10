@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.techhivestudio.app-mergeDebugResources-31:/values-en-rXC/values-en-rXC.xml",
+            "outputFile": "com.techhivestudio.app-mergeDebugResources-43:/values-en-rXC/values-en-rXC.xml",
             "map": [
                 {
                     "source": "C:\\Users\\DFIT\\.gradle\\caches\\8.13\\transforms\\bfa76068636005cc017f8d222fde73a4\\transformed\\core-1.12.0\\res\\values-en-rXC\\values-en-rXC.xml",
